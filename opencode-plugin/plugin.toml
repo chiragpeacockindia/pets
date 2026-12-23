@@ -1,0 +1,7 @@
+id = "pets"
+name = "Pets"
+version = "1.0.0"
+contract = "1.22"
+entry = "init.ts"
+description = "A little desktop pet that roams your screen and reacts while OpenCode works."
+capabilities = ["windows"]

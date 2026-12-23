@@ -1,0 +1,5 @@
+build/
+dist/
+resources/AppIcon.icns
+*.bak*
+.DS_Store
